@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Color 3D · Yehyeon Park</title>
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="concept.css?v=12">
+</head>
+<body>
+
+<!-- 상단 바: 모든 하위 페이지에 똑같이 복사되어 있어요. 메뉴를 바꾸면 모든 파일에서 같이 바꿔 주세요. -->
+<header class="site-head grid">
+  <a class="name" href="index.html">Yehyeon Park</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="projects.html" aria-current="page"><span class="n">01</span>Projects</a>
+    <a href="publications.html"><span class="n">02</span>Publications</a>
+    <a href="side.html"><span class="n">03</span>Side</a>
+    <a href="cv.html"><span class="n">04</span>CV</a>
+  </nav>
+  <button class="menu-btn label" type="button" popovertarget="menu">Menu</button>
+  <button class="theme-toggle" id="theme" type="button" aria-label="Toggle light / dark">
+    <span class="dot"></span><span id="theme-label">Theme</span>
+  </button>
+</header>
+
+<!-- 휴대폰 메뉴 (Menu 버튼을 누르면 화면을 덮음) -->
+<div class="menu-sheet" id="menu" popover>
+  <button class="menu-close label" type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+  <nav class="index" aria-label="Main">
+    <a href="index.html"><span class="n">00</span>Home</a>
+    <a href="projects.html"><span class="n">01</span>Projects</a>
+    <a href="publications.html"><span class="n">02</span>Publications</a>
+    <a href="side.html"><span class="n">03</span>Side</a>
+    <a href="cv.html"><span class="n">04</span>CV</a>
+  </nav>
+</div>
+
+<main>
+<section class="page-head grid">
+  <p class="crumb label"><a href="projects.html">Projects</a> / 03</p>
+  <h1 class="page-title long"><span class="vt" style="view-transition-name: p-color3d">Color 3D: a tactile display for color</span></h1>
+  <p class="page-lead">A tactile display that turns the colors of an image into physical height, so that people with visual impairments can feel color with their fingertips.</p>
+</section>
+
+<section class="grid" style="padding-bottom: clamp(40px, 7vh, 80px);">
+  <dl class="spec">
+    <div><dt class="label">Period</dt><dd>2025.07 — 2025.12</dd></div>
+    <div><dt class="label">Team</dt><dd>Sumin Lee (lead)<br>Yehyeon Park</dd></div>
+    <div><dt class="label">Output</dt><dd>Poster paper, HCI Korea 2026<br>Invited talk, ICAT 2025</dd></div>
+  </dl>
+</section>
+
+<section class="block grid">
+  <p class="label">Overview</p>
+  <div class="prose">
+    <p>About 2.5 million people in Korea, and 285 million worldwide, live with visual impairment. Color carries meaning about objects, states and emotions, yet it is largely out of reach for them. Existing aids rely on spoken descriptions, which are indirect, or on braille-style displays, which are binary and cannot represent continuous color.</p>
+    <p>Color 3D takes a different route: it maps color onto <em>height</em>, rendered on a grid of 24 motor-driven pins that can be felt directly.</p>
+  </div>
+</section>
+
+<section class="block grid">
+  <p class="label">Approach</p>
+  <div class="prose">
+    <ul>
+      <li><strong>Color–height mapping.</strong> Projecting the three-dimensional color space onto a single height value. Two strategies, one based on HSV hue and one on CIELAB lightness, were compared in a 1,000-sample Monte Carlo simulation over random sRGB colors, scored on coverage of the height range and on collision rate between distinct colors.</li>
+      <li><strong>System.</strong> An iOS app reads the camera in real time, analyses color on the device and streams commands over Bluetooth Low Energy to an ESP32 controller driving 24 independent servo motors. A voice-guided interface and an AI image description make the app usable without sight.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block grid">
+  <p class="label">Results</p>
+  <div class="prose">
+    <p>The HSV-based mapping was adopted: it used the actuator range about 11 percentage points more fully than the LAB-based mapping, with fewer collisions. The project was presented as an invited talk at ICAT 2025 and as a poster paper at HCI Korea 2026.</p>
+    <p>Next steps: a user study with visually impaired participants, a higher-resolution pin grid, and adding vibration and temperature as further tactile channels.</p>
+  </div>
+</section>
+
+<section class="block grid">
+  <p class="label">Links</p>
+  <div class="prose">
+    <p><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12746013">Paper (DBpia)</a> &nbsp; <a href="https://suminxlee.com/projects/color-3d">Project page by Sumin Lee</a></p>
+  </div>
+</section>
+</main>
+
+<nav class="pager grid label">
+  <a href="projects.html">← All projects</a>
+  <a class="next" href="project-bodybang.html">Next project →</a>
+</nav>
+
+<footer class="foot grid label">
+  <span>© 2026 Yehyeon Park</span>
+  <span>Built by hand, HTML / CSS</span>
+  <span>Last revised 2026.11</span>
+  <a class="up" href="#">Top ↑</a>
+</footer>
+
+<script src="site.js?v=10"></script>
+</body>
+</html>

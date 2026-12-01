@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yehyeon Park</title>
+  <meta name="description" content="Yehyeon Park — research portfolio">
+  <!-- 저장된 테마를 먼저 적용해서 깜빡임 방지 -->
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="concept.css?v=12">
+</head>
+<body>
+
+<header class="top grid">
+  <a class="name" href="index.html">Yehyeon Park</a>
+  <div class="info i1">
+    <span class="label">Study</span>
+    Civil and Environmental Engineering<br>Seoul National University
+  </div>
+  <div class="info i2">
+    <span class="label">Currently</span>
+    Undergraduate Research Intern<br><a href="https://hgoh.gitlab.io/group.html">Structural Analysis Research Group</a>
+  </div>
+  <div class="info i3">
+    <span class="label">Contact</span>
+    <a href="mailto:pyh0275@snu.ac.kr">pyh0275@snu.ac.kr</a><br>
+    <a href="https://github.com/yehy918">GitHub</a>, <a href="https://www.linkedin.com/in/%EC%98%88%ED%98%84-%EB%B0%95-61b2483a0">LinkedIn</a>
+  </div>
+  <button class="theme-toggle" id="theme" type="button" aria-label="밝게/어둡게 전환">
+    <span class="dot"></span><span id="theme-label">Theme</span>
+  </button>
+</header>
+
+<section class="hero grid">
+  <nav class="index" aria-label="Main">
+    <!-- 각 단어의 view-transition-name 이 하위 페이지 제목과 같아서, 누르면 단어가 제목 자리로 이어져요 -->
+    <a href="projects.html"><span class="n vt" style="view-transition-name: n-projects">01</span><span class="vt" style="view-transition-name: t-projects">Projects</span></a>
+    <a href="publications.html"><span class="n vt" style="view-transition-name: n-publications">02</span><span class="vt" style="view-transition-name: t-publications">Publications</span></a>
+    <a href="side.html"><span class="n vt" style="view-transition-name: n-side">03</span><span class="vt" style="view-transition-name: t-side">Side</span></a>
+    <a href="cv.html"><span class="n vt" style="view-transition-name: n-cv">04</span><span class="vt" style="view-transition-name: t-cv">CV</span></a>
+  </nav>
+
+  <figure class="frame" id="frame">
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="ruler-x"></div>
+    <div class="ruler-y"></div>
+
+    <figcaption class="fig-label label"><span>Fig. 01</span><b>Band-gap metamaterial</b></figcaption>
+  </figure>
+</section>
+
+<section class="statement grid">
+  <p class="label">About</p>
+  <p class="big">
+    Yehyeon Park studies civil and environmental engineering at Seoul National University,
+    <span class="dim">drawn to metamaterials: engineered structures that steer, focus, and stop waves.</span>
+  </p>
+</section>
+
+<section class="list grid" id="work">
+  <p class="label">Selected Projects</p>
+  <ol class="rows">
+    <li><a class="row" href="project-thesis.html">
+      <span class="n">01</span>
+      <span class="t">Dispersion Analysis of Coupled Oscillator Systems and Their Continuum Equivalents<small>B.S. thesis: when a mass–spring lattice can be treated as a continuum, with damping and on-site stiffness.</small></span>
+      <span class="m">Thesis</span>
+      <span class="y">2026</span>
+      <span class="arrow">→</span>
+    </a></li>
+    <li><a class="row" href="project-hookup.html">
+      <span class="n">02</span>
+      <span class="t">Automated Hook-up Piping Reconfiguration for Semiconductor Tool Replacement<small>A Revit API module that rebuilds only the piping a tool replacement actually changes.</small></span>
+      <span class="m">BIM · Revit API</span>
+      <span class="y">2026</span>
+      <span class="arrow">→</span>
+    </a></li>
+    <li><a class="row" href="project-color-3d.html">
+      <span class="n">03</span>
+      <span class="t">Color 3D: a tactile display for color<small>Turning the colors of an image into physical height for people with visual impairments.</small></span>
+      <span class="m">HCI · Team</span>
+      <span class="y">2025</span>
+      <span class="arrow">→</span>
+    </a></li>
+    <li><a class="row" href="project-bodybang.html">
+      <span class="n">04</span>
+      <span class="t">Body Bang: smart-floor games for children’s fitness<small>Nine years of school fitness data, and floor-projection games for the abilities in decline.</small></span>
+      <span class="m">Data · Team</span>
+      <span class="y">2024</span>
+      <span class="arrow">→</span>
+    </a></li>
+  </ol>
+</section>
+
+<section class="list grid" id="pubs">
+  <p class="label">Publications</p>
+  <ol class="rows">
+    <li><a class="row" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12746013">
+      <span class="n">C1</span>
+      <span class="t">3D Tactile Display for Non-visual Color Perception<span class="tag">Poster</span>
+        <small>Sumin Lee, <span class="me">Yehyeon Park</span></small></span>
+      <span class="m">HCI Korea 2026</span>
+      <span class="y">2026</span>
+      <span class="arrow">↗</span>
+    </a></li>
+  </ol>
+</section>
+
+<section class="list grid news">
+  <p class="label">News</p>
+  <ol class="rows">
+    <li class="row"><span class="y">2027 Spring</span><span class="t">Heading to North Carolina State University for an exchange semester.</span></li>
+    <li class="row"><span class="y">2026 Fall</span><span class="t">Presented my B.S. thesis, “Dispersion Analysis of Coupled Oscillator Systems and Their Continuum Equivalents.”</span></li>
+    <li class="row"><span class="y">2026.11</span><span class="t">Selected for the Korea–U.S. Advanced Industry Youth Exchange Scholarship (6th cohort).</span></li>
+    <li class="row"><span class="y">2026.01</span><span class="t">Joined the <a href="https://hgoh.gitlab.io/group.html">Structural Analysis Research Group</a> (Prof. Heedong Goh) as an undergraduate research intern.</span></li>
+    <li class="row"><span class="y">2026.01</span><span class="t">Presented “3D Tactile Display for Non-visual Color Perception” at HCI Korea 2026.</span></li>
+    <li class="row"><span class="y">2024.08</span><span class="t">Excellence Award at the 6th Education Public Data Analysis Contest (Ministry of Education), with team Body Bang.</span></li>
+  </ol>
+</section>
+
+<footer class="foot grid label">
+  <span>© 2026 Yehyeon Park</span>
+  <span>Built by hand, HTML / CSS</span>
+  <span>Last revised 2026.11</span>
+  <a class="up" href="#">Top ↑</a>
+</footer>
+
+<!-- ?v= 숫자: 파일을 고칠 때마다 올리면 브라우저가 예전 파일을 쓰지 않아요 -->
+<script src="site.js?v=10"></script>
+<script src="field.js?v=10"></script>
+</body>
+</html>

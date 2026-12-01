@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B.S. Thesis · Yehyeon Park</title>
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="concept.css?v=12">
+</head>
+<body>
+
+<!-- 상단 바: 모든 하위 페이지에 똑같이 복사되어 있어요. 메뉴를 바꾸면 모든 파일에서 같이 바꿔 주세요. -->
+<header class="site-head grid">
+  <a class="name" href="index.html">Yehyeon Park</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="projects.html" aria-current="page"><span class="n">01</span>Projects</a>
+    <a href="publications.html"><span class="n">02</span>Publications</a>
+    <a href="side.html"><span class="n">03</span>Side</a>
+    <a href="cv.html"><span class="n">04</span>CV</a>
+  </nav>
+  <button class="menu-btn label" type="button" popovertarget="menu">Menu</button>
+  <button class="theme-toggle" id="theme" type="button" aria-label="Toggle light / dark">
+    <span class="dot"></span><span id="theme-label">Theme</span>
+  </button>
+</header>
+
+<!-- 휴대폰 메뉴 (Menu 버튼을 누르면 화면을 덮음) -->
+<div class="menu-sheet" id="menu" popover>
+  <button class="menu-close label" type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+  <nav class="index" aria-label="Main">
+    <a href="index.html"><span class="n">00</span>Home</a>
+    <a href="projects.html"><span class="n">01</span>Projects</a>
+    <a href="publications.html"><span class="n">02</span>Publications</a>
+    <a href="side.html"><span class="n">03</span>Side</a>
+    <a href="cv.html"><span class="n">04</span>CV</a>
+  </nav>
+</div>
+
+<main>
+<section class="page-head grid">
+  <p class="crumb label"><a href="projects.html">Projects</a> / 01</p>
+  <h1 class="page-title long"><span class="vt" style="view-transition-name: p-thesis">Dispersion Analysis of Coupled Oscillator Systems and Their Continuum Equivalents</span></h1>
+  <p class="page-lead">My B.S. thesis. When can a lattice of masses and springs be treated as a continuous material, once the lattice also has on-site stiffness and damping?</p>
+</section>
+
+<section class="grid" style="padding-bottom: clamp(40px, 7vh, 80px);">
+  <dl class="spec">
+    <div><dt class="label">Type</dt><dd>B.S. thesis<br>Poster presentation</dd></div>
+    <div><dt class="label">Term</dt><dd>Fall 2026</dd></div>
+    <div><dt class="label">Advisor</dt><dd>Prof. Heedong Goh</dd></div>
+    <div><dt class="label">Group</dt><dd>Structural Analysis<br>Research Group, SNU</dd></div>
+  </dl>
+</section>
+
+<section class="block grid">
+  <p class="label">Question</p>
+  <div class="prose">
+    <p>Periodic mass–spring lattices are the simplest model of waves in discrete media, and their dispersion relation decides which waves can travel through them. At long wavelengths the lattice is usually replaced by an equivalent continuum. The thesis asks how far that replacement holds for a one-dimensional lattice with nearest-neighbour springs, on-site stiffness and viscous damping.</p>
+  </div>
+</section>
+
+<section class="block grid">
+  <p class="label">Model</p>
+  <div class="prose">
+    <p>Equation of motion of the <i>j</i>th mass:</p>
+    <p class="eq">m ü<sub>j</sub> + c u̇<sub>j</sub> − k (u<sub>j+1</sub> − 2u<sub>j</sub> + u<sub>j−1</sub>) + κ u<sub>j</sub> = 0</p>
+    <p>Normalized dispersion relations, with ω<sub>os</sub> = √(k/m) and ζ = c / (2√(mk)):</p>
+    <p class="eq">Re(ω)/ω<sub>os</sub> = √( 4 sin²(qp/2) + κ/k − ζ² )<span class="tag">Discrete</span></p>
+    <p class="eq">Re(ω)/ω<sub>os</sub> = √( (qp)² + κ/k − ζ² )<span class="tag">Continuum</span></p>
+  </div>
+</section>
+
+<section class="block grid">
+  <p class="label">Findings</p>
+  <div class="prose">
+    <ol>
+      <li>The normalized dispersion depends on only two parameters: the stiffness ratio κ/k and the damping ratio ζ.</li>
+      <li>At a given frequency, the continuum model’s wavenumber error, Δ(qp) ≈ s³/24, does not depend on κ/k. The frequency band where the error stays small, however, narrows roughly as 1/√(κ/k): about 0.75 for κ/k = 0.1 and 0.22 for κ/k = 5.</li>
+      <li>Damping lowers both edges of the pass band. For ζ ≥ √(κ/k + 4) no lattice mode oscillates, while the continuum always keeps oscillating short-wavelength modes.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="block grid">
+  <p class="label">Links</p>
+  <div class="prose">
+    <p><a href="files/yehyeon-park-bs-thesis-poster.pdf" target="_blank" rel="noopener">Poster (PDF)</a></p>
+  </div>
+</section>
+</main>
+
+<nav class="pager grid label">
+  <a href="projects.html">← All projects</a>
+  <a class="next" href="project-hookup.html">Next project →</a>
+</nav>
+
+<footer class="foot grid label">
+  <span>© 2026 Yehyeon Park</span>
+  <span>Built by hand, HTML / CSS</span>
+  <span>Last revised 2026.11</span>
+  <a class="up" href="#">Top ↑</a>
+</footer>
+
+<script src="site.js?v=10"></script>
+</body>
+</html>

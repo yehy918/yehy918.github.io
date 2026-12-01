@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Mountain · Yehyeon Park</title>
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="concept.css?v=12">
+</head>
+<body>
+
+<!-- 상단 바: 모든 하위 페이지에 똑같이 복사되어 있어요. 메뉴를 바꾸면 모든 파일에서 같이 바꿔 주세요. -->
+<header class="site-head grid">
+  <a class="name" href="index.html">Yehyeon Park</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="projects.html"><span class="n">01</span>Projects</a>
+    <a href="publications.html"><span class="n">02</span>Publications</a>
+    <a href="side.html" aria-current="page"><span class="n">03</span>Side</a>
+    <a href="cv.html"><span class="n">04</span>CV</a>
+  </nav>
+  <button class="menu-btn label" type="button" popovertarget="menu">Menu</button>
+  <button class="theme-toggle" id="theme" type="button" aria-label="Toggle light / dark">
+    <span class="dot"></span><span id="theme-label">Theme</span>
+  </button>
+</header>
+
+<!-- 휴대폰 메뉴 (Menu 버튼을 누르면 화면을 덮음) -->
+<div class="menu-sheet" id="menu" popover>
+  <button class="menu-close label" type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+  <nav class="index" aria-label="Main">
+    <a href="index.html"><span class="n">00</span>Home</a>
+    <a href="projects.html"><span class="n">01</span>Projects</a>
+    <a href="publications.html"><span class="n">02</span>Publications</a>
+    <a href="side.html"><span class="n">03</span>Side</a>
+    <a href="cv.html"><span class="n">04</span>CV</a>
+  </nav>
+</div>
+
+<main>
+<section class="page-head grid">
+  <p class="crumb label"><a href="side.html">Side</a> / Studio</p>
+  <h1 class="page-title long"><span class="vt" style="view-transition-name: p-mountain">The Mountain</span></h1>
+  <p class="page-lead">A lightweight pavilion for Songhyeon Green Plaza in central Seoul: a faceted roof carried by a dense field of slender diagonal members, set against the mountains rising behind the city.</p>
+</section>
+
+<section class="grid" style="padding-bottom: clamp(40px, 7vh, 80px);">
+  <dl class="spec">
+    <div><dt class="label">Course</dt><dd>Basic Studio 2<br>Dept. of Architecture, SNU</dd></div>
+    <div><dt class="label">Term</dt><dd>Fall 2025</dd></div>
+    <div><dt class="label">Site</dt><dd>Songhyeon Green Plaza<br>Jongno, Seoul</dd></div>
+    <div><dt class="label">Media</dt><dd>Timber stick model<br>Drawings, renderings</dd></div>
+  </dl>
+</section>
+
+<section class="grid">
+  <figure class="fig">
+    <img src="images/studio/mountain-model.jpg" alt="Timber stick model of the pavilion">
+    <figcaption class="label"><span>Fig. 1</span><b>Study model: a faceted roof on a lattice of diagonal members.</b></figcaption>
+  </figure>
+</section>
+
+<section class="block grid">
+  <p class="label">Concept</p>
+  <div class="prose">
+    <p>Songhyeon Green Plaza is a rare open field in the middle of downtown Seoul, with office towers on one side and the ridgelines of the northern mountains on the other. The pavilion borrows that landscape: its roof is folded into peaks and valleys, and it is held up not by a few columns but by many thin members leaning in different directions, like trees on a slope.</p>
+  </div>
+</section>
+
+<section class="block grid">
+  <p class="label">Structure</p>
+  <div class="prose">
+    <p>The roof is a set of triangulated planes. Each plane rests on a cluster of slender sticks that branch at the top, so loads spread across many small members instead of a few large ones. The study model was built from timber sticks to test how the lattice stands and how light passes through it.</p>
+  </div>
+</section>
+
+<section class="grid">
+  <div class="plates">
+    <figure class="wide">
+      <a href="images/studio/mountain-render.jpg"><img src="images/studio/mountain-render.jpg" alt="Site collage: the plaza between the city and the mountains." loading="lazy"></a>
+      <figcaption class="label"><span>Plate 01</span><b>Site collage: the plaza between the city and the mountains.</b></figcaption>
+    </figure>
+    <figure>
+      <a href="images/studio/mountain-west.jpg"><img src="images/studio/mountain-west.jpg" alt="West elevation." loading="lazy"></a>
+      <figcaption class="label"><span>Plate 02</span><b>West elevation.</b></figcaption>
+    </figure>
+    <figure>
+      <a href="images/studio/mountain-diagrams.jpg"><img src="images/studio/mountain-diagrams.jpg" alt="Roof geometry, materials, site plan and interior views." loading="lazy"></a>
+      <figcaption class="label"><span>Plate 03</span><b>Roof geometry, materials, site plan and interior views.</b></figcaption>
+    </figure>
+    <figure class="wide">
+      <a href="images/studio/mountain-south-section.jpg"><img src="images/studio/mountain-south-section.jpg" alt="South elevation and section." loading="lazy"></a>
+      <figcaption class="label"><span>Plate 04</span><b>South elevation and section.</b></figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+
+<nav class="pager grid label">
+  <a href="side.html">← Side</a>
+  <a class="next" href="project-youth.html">Next project →</a>
+</nav>
+<footer class="foot grid label">
+  <span>© 2026 Yehyeon Park</span>
+  <span>Built by hand, HTML / CSS</span>
+  <span>Last revised 2026.11</span>
+  <a class="up" href="#">Top ↑</a>
+</footer>
+
+<script src="site.js?v=10"></script>
+</body>
+</html>
